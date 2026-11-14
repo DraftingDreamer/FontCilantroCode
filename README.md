@@ -1,3 +1,5 @@
+<p align="center"><img src="logo.svg" width="112" alt="香菜碼等寬 logo"></p>
+
 # 香菜碼等寬 Cilantro Code Mono
 
 **為繁體中文程式設計而生的等寬字型**：中英文 **2:1 精準對齊**，字裡還留著教科書體的手寫溫度。
@@ -173,6 +175,8 @@ Red Hat Mono（MCKL・Pentagram／紅帽品牌字, 2021）──► 香菜碼等
 
 「Cilantro Code」與「香菜碼」為**保留字型名稱（Reserved Font Name）**——你可以拿它做衍生版本，只是衍生版不能沿用這兩個名稱。
 
+Logo（[`logo.svg`](logo.svg)）不在 OFL 授權範圍內，著作權屬 © DraftingDreamer，保留所有權利。
+
 上游著作權聲明：
 
 - Portions Copyright 2025 The Iansui Project Authors — [ButTaiwan/iansui](https://github.com/ButTaiwan/iansui)
@@ -207,5 +211,7 @@ It merges two OFL-licensed fonts: **[Iansui](https://github.com/ButTaiwan/iansui
 **Known limitations:** no Italic, no programming ligatures, synthesised CJK bold, and large files (9.5 MB Regular / 19.8 MB Bold).
 
 **Install:** download the `.ttf` files from [Releases](https://github.com/DraftingDreamer/FontCilantroCode/releases/latest), then set your editor font family to `Cilantro Code Mono`.
+
+**License:** the font is released under the SIL Open Font License 1.1. The logo ([`logo.svg`](logo.svg)) is not covered by the OFL — © DraftingDreamer, all rights reserved.
 
 **Keywords:** Traditional Chinese monospace font · CJK coding font · duospace · 繁體中文等寬字型 · 程式設計字型 · Taiwan · Iansui · Red Hat Mono · SIL OFL
